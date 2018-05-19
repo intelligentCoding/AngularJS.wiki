@@ -13,7 +13,7 @@ We can also do the combination of both: it's called **Two-Way-Binding ([(ngModel
 
 
 ## String Interpolation:
-```nodejs
+```angularjs
 import { Component } from '@angular/core';
 @Component({
     selector:'app-server',
