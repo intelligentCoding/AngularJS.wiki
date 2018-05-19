@@ -12,6 +12,27 @@ There is also communication from html to typescript that is done by **Event Bind
 We can also do the combination of both: it's called **Two-Way-Binding ([(ngModel)] = "data")**
 
 
-```NodeJs
-asdfasdfsadfsdafs
+## String Interpolation:
+```nodejs
+import { Component } from '@angular/core';
+@Component({
+    selector:'app-server',
+    templateUrl: './server.component.html'
+})
+
+export class ServerComponent{
+    serverId: number = 10;
+    serverStatus: string = 'offline';
+
+    getServerStatus(){
+        return this.serverStatus;
+    }
+
+
+}
+```
+
+```nodejs
+<h3>Server with ID {{ serverId }} is {{ getServerStatus() }}</h3>
+
 ```
