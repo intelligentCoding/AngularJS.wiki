@@ -32,7 +32,7 @@ export class ServerComponent{
 }
 ```
 
-```nodejs
+```html
 <h3>Server with ID {{ serverId }} is {{ getServerStatus() }}</h3>
 
 ```
