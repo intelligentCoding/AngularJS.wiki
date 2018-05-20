@@ -36,3 +36,36 @@ export class ServerComponent{
 <h3>Server with ID {{ serverId }} is {{ getServerStatus() }}</h3>
 
 ```
+## Property Binding:
+```typescript
+import { Component, OnInit } from '@angular/core';
+
+@Component({
+  selector: 'app-servers',
+  templateUrl: './servers.component.html',
+  styleUrls: ['./servers.component.css']
+})
+export class ServersComponent implements OnInit {
+
+  allowNewServer = false;
+
+
+  constructor() {
+
+      setTimeout( () => {
+        this.allowNewServer = true;
+      } , 2000);
+   }
+
+  ngOnInit() {
+  }
+
+}
+
+```
+
+```html
+<button class="btn btn-primary" 
+[disabled] = "!allowNewServer" >
+ Add Server </button>
+```
